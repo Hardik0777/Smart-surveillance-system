@@ -1,0 +1,64 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# YOLOv5 cloned repo
+yolov5/
+
+# Dataset (too large for GitHub)
+Face Mask Dataset/
+Face-Mask-Dataset/
+dataset/
+
+# Large model file (28MB)
+yolov5s.onnx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Database
+*.db
+
+# Auto-generated logs and recordings
+logs/
+recordings/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Old step files (already reorganized into src/)
+step1_detection.py
+step2_zone.py
+step3_train_mask.py
+step4_complete.py
+step5_export.py
+step6_ultimate.py
+step7_report.py
+step8_outstanding.py
+step9_final.py
+step10_final_report.py
+main_jetson_optimized.py
+archive.zip
+upload/
+test_setup.py
+test_telegram2.py
+test_voice.py
+yolov5s.pt
+screenshots/
+mask_classifier.onnx
+mask_classifier.pth
+surveillance_report.png
+final_analytics_report.png
